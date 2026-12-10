@@ -86,7 +86,7 @@ export const IPCameraIntegration: React.FC<IPCameraIntegrationProps> = ({ lang }
           <div className="space-y-1.5 text-xs font-mono bg-slate-50 p-3 rounded-lg border border-slate-200">
             <div className="text-slate-500">{isAr ? 'رابط البث المُولّد (Stream URL):' : 'Generated Stream URL:'}</div>
             <div className="text-emerald-700 font-bold break-all">
-              {streamProtocol === 'rtsp' ? `rtsp://admin:<REDACTED>@${ipAddress}:554/stream1` : `http://${ipAddress}/videostream.cgi`}
+              {streamProtocol === 'rtsp' ? `rtsp://admin:password@${ipAddress}:554/stream1` : `http://${ipAddress}/videostream.cgi`}
             </div>
           </div>
 
@@ -122,7 +122,7 @@ export const IPCameraIntegration: React.FC<IPCameraIntegrationProps> = ({ lang }
             <div className="text-purple-400">import</div>
             <div className="ps-4">cv2</div>
             <div className="text-slate-500"># RTSP IP Camera Connection string</div>
-            <div>rtsp_url = <span className="text-emerald-300">"rtsp://admin:<REDACTED>@{ipAddress}:554/stream1"</span></div>
+            <div>rtsp_url = <span className="text-emerald-300">"rtsp://admin:pass@{ipAddress}:554/stream1"</span></div>
             <div className="text-slate-500"># Open video capture stream</div>
             <div>cap = cv2.VideoCapture(rtsp_url)</div>
             <div className="text-purple-400">while</div> <div className="inline">cap.isOpened():</div>

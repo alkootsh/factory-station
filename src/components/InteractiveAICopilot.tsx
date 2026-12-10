@@ -74,7 +74,7 @@ export const InteractiveAICopilot: React.FC<InteractiveAICopilotProps> = ({ lang
   // Deep industrial domain response generator
   const generateExpertResponse = async (userText: string): Promise<string> => {
     // Check if Gemini API key exists in environment
-    const apiKey = import.meta.env.VITE_GEMINI_API_KEY || (typeof process !== '<REDACTED>' && process.env?.GEMINI_API_KEY);
+    const apiKey = import.meta.env.VITE_GEMINI_API_KEY || (typeof process !== 'undefined' && process.env?.GEMINI_API_KEY);
 
     if (apiKey) {
       try {

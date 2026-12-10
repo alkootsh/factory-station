@@ -16,7 +16,7 @@ import requests
 import time
 
 # --- FALCON EYE INDUSTRIAL AI EDGE CORE ---
-RTSP_URL = "rtsp://admin:<REDACTED>@192.168.1.108:554/stream1"
+RTSP_URL = "rtsp://admin:admin@192.168.1.108:554/stream1"
 ARDUINO_API = "http://192.168.1.50/sort" # ESP32 / Arduino Endpoint
 
 def detect_fruit_defects(frame):
